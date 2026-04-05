@@ -1,0 +1,36 @@
+{
+  "versions": [
+    {
+      "id": "6.0.0",
+      "name": "MyJonCraft SGS - v6.0.0 Release",
+      "file": "MyJonCraft.SGS.-.v6.0.0.Release.zip",
+      "base": "1",
+      "javaArgs": "-Xmx6G",
+      "recommended": true
+    },
+    {
+      "id": "6.0.1",
+      "name": "MyJonCraft SGS - v6.0.1 Release",
+      "file": "MyJonCraft.SGS.-.v6.0.1.Release.zip",
+      "base": "1",
+      "javaArgs": "-Xmx6G",
+      "recommended": true
+    },
+    {
+      "id": "6.0.1-opt",
+      "name": "MyJonCraft SGS (Optimized) - v6.0.1 Release",
+      "file": "MyJonCraft.SGS.(Optimized).-.v6.0.1.Release.zip",
+      "base": "1",
+      "javaArgs": "-Xmx6G",
+      "recommended": true
+    },
+    {
+      "id": "6.0.2",
+      "name": "MyJonCraft SGS - v6.0.2 Release",
+      "file": "MyJonCraft.SGS.-.v6.0.2.Release.zip",
+      "base": "1",
+      "javaArgs": "-Xmx6G",
+      "recommended": true
+    }
+  ]
+}
